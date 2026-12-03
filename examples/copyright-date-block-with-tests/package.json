@@ -13,10 +13,10 @@
 		"packages-update": "wp-scripts packages-update",
 		"plugin-zip": "wp-scripts plugin-zip",
 		"start": "wp-scripts start",
-		"test:unit": "wp-scripts test-unit-js --verbose",
-		"test:unit:help": "wp-scripts test-unit-js --help",
-		"test:unit:watch": "wp-scripts test-unit-js --watch",
-		"test:unit:debug": "wp-scripts --inspect-brk test-unit-js --runInBand --no-cache",
+		"test:unit": "wp-scripts test-unit-jest --verbose",
+		"test:unit:help": "wp-scripts test-unit-jest --help",
+		"test:unit:watch": "wp-scripts test-unit-jest --watch",
+		"test:unit:debug": "wp-scripts --inspect-brk test-unit-jest --runInBand --no-cache",
 		"wp-env": "wp-env",
 		"env:start": "wp-env start",
 		"env:stop": "wp-env stop",
@@ -30,9 +30,11 @@
 		"@testing-library/jest-dom": "^6.6.3",
 		"@testing-library/react": "^14.1.2",
 		"@testing-library/user-event": "^14.6.1",
-		"@wordpress/blocks": "^14.10.0",
+		"@wordpress/blocks": "^17.3.0",
 		"@wordpress/env": "^10.21.0",
-		"@wordpress/scripts": "^37.3.0"
+		"@wordpress/scripts": "^37.3.0",
+		"jest": "^30.5.2",
+		"jest-environment-jsdom": "^30.5.2"
 	},
 	"overrides": {
 		"basic-ftp": "5.3.1",

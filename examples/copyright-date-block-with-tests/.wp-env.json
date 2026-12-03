@@ -1,6 +1,9 @@
 {
-	"core": "WordPress/WordPress",
+	"core": null,
 	"plugins": [ "." ],
+	"lifecycleScripts": {
+		"afterStart": "wp-env run cli wp theme activate twentytwentyfive && wp-env run tests-cli wp theme activate twentytwentyfive"
+	},
 	"env": {
 		"development": {
 			"port": 8889

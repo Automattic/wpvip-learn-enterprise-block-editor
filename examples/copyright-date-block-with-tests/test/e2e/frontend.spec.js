@@ -141,8 +141,14 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 
 		await editor.openDocumentSettingsSidebar();
 		await page.getByRole( 'tab', { name: 'Styles' } ).click();
+		// Color and font size are hidden by default in the Typography panel,
+		// so enable them from the panel's options menu first.
+		await page.getByRole( 'button', { name: 'Typography options' } ).click();
+		await page.getByRole( 'menuitemcheckbox', { name: 'Color' } ).click();
+		await page.getByRole( 'menuitemcheckbox', { name: 'Size' } ).click();
+		await page.keyboard.press( 'Escape' );
 		// color
-		await page.getByRole( 'button', { name: 'Text' } ).click();
+		await page.getByRole( 'button', { name: 'Color' } ).click();
 		await page.getByRole( 'option', { name: 'Accent 3' } ).click();
 		// typography
 		await page.getByRole( 'radio', { name: 'Large', exact: true } ).click();
