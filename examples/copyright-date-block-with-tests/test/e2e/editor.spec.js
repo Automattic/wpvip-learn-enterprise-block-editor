@@ -18,14 +18,14 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// Verify the block is visible in the iframe
 		await expect(
 			editorIframe.locator(
-				'[data-type="create-block/copyright-date-block-with-tests"]'
-			)
+				'[data-type="create-block/copyright-date-block-with-tests"]',
+			),
 		).toBeVisible();
 	} );
 
@@ -40,12 +40,12 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// First find the block itself and verify it's visible
 		const blockInIframe = editorIframe.locator(
-			'[data-type="create-block/copyright-date-block-with-tests"]'
+			'[data-type="create-block/copyright-date-block-with-tests"]',
 		);
 		await expect( blockInIframe ).toBeVisible();
 
@@ -55,17 +55,17 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 		// Wait for save notification - this is in the main document, not iframe
 		await expect( page.locator( '.components-snackbar' ) ).toContainText(
 			'Draft saved',
-			{ message: 'Post should be saved successfully' }
+			{ message: 'Post should be saved successfully' },
 		);
 
 		const postContent = await editor.getEditedPostContent();
 		expect( postContent ).toContain(
 			'<!-- wp:create-block/copyright-date-block-with-tests',
-			'Post content should contain the copyright date block opening comment'
+			'Post content should contain the copyright date block opening comment',
 		);
 		expect( postContent ).toContain(
 			currentYear,
-			'Post content should contain the current year'
+			'Post content should contain the current year',
 		);
 	} );
 
@@ -77,45 +77,45 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 		const startingYear = '2020';
 		await setupPostWithStartingYearCopyrightBlock(
 			{ admin, editor, page },
-			startingYear
+			startingYear,
 		);
 
 		const currentYear = new Date().getFullYear().toString();
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// First find the block itself and verify it's visible
 		const blockInIframe = editorIframe.locator(
-			'[data-type="create-block/copyright-date-block-with-tests"]'
+			'[data-type="create-block/copyright-date-block-with-tests"]',
 		);
 		await expect( blockInIframe ).toBeVisible();
 
 		// Check the text content of the entire block
 		await expect( blockInIframe ).toContainText(
-			`© ${ startingYear }–${ currentYear }`
+			`© ${ startingYear }–${ currentYear }`,
 		);
 
 		// Wait for save notification - in main document
 		await expect( page.locator( '.components-snackbar' ) ).toContainText(
 			'Draft saved',
-			{ message: 'Post should be saved successfully' }
+			{ message: 'Post should be saved successfully' },
 		);
 
 		const postContent = await editor.getEditedPostContent();
 		expect( postContent ).toContain(
 			'<!-- wp:create-block/copyright-date-block-with-tests',
-			'Post content should contain the copyright date block opening comment'
+			'Post content should contain the copyright date block opening comment',
 		);
 		expect( postContent ).toContain(
 			`"startingYear":"${ startingYear }"`,
-			'Post content should contain the startingYear attribute'
+			'Post content should contain the startingYear attribute',
 		);
 		expect( postContent ).toContain(
 			'"showStartingYear":true',
-			'Post content should have showStartingYear set to true'
+			'Post content should have showStartingYear set to true',
 		);
 	} );
 
@@ -127,17 +127,17 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 		const startingYear = '2020';
 		await setupPostWithStartingYearCopyrightBlock(
 			{ admin, editor, page },
-			startingYear
+			startingYear,
 		);
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// Find the copyright block - inside iframe
 		const copyrightBlock = editorIframe.locator(
-			'[data-type="create-block/copyright-date-block-with-tests"]'
+			'[data-type="create-block/copyright-date-block-with-tests"]',
 		);
 		await expect( copyrightBlock ).toBeVisible();
 
@@ -152,7 +152,7 @@ test.describe( 'Copyright Date Block Editor Test Suite', () => {
 
 		// Look for the toggle in the sidebar
 		const showStartingYearToggle = page.locator(
-			'.components-toggle-control label:has-text("Show starting year")'
+			'.components-toggle-control label:has-text("Show starting year")',
 		);
 		await expect( showStartingYearToggle ).toBeVisible();
 

@@ -16,14 +16,14 @@ const ReviewPanel = () => {
 		return {
 			postId: currentPostId,
 			reviewStatus: select( 'review-system/review' ).getReviewStatus(
-				currentPostId
+				currentPostId,
 			),
 			log: select( 'review-system/review' ).getReviewLog( currentPostId ),
 		};
 	} );
 
 	const { updateReviewStatus, clearHistory } = useDispatch(
-		'review-system/review'
+		'review-system/review',
 	);
 	const { toggleEditorPanelOpened } = useDispatch( editStore );
 
@@ -37,8 +37,8 @@ const ReviewPanel = () => {
 			window.confirm(
 				__(
 					'Are you sure you want to clear the history?',
-					'review-system'
-				)
+					'review-system',
+				),
 			)
 		) {
 			clearHistory( postId );

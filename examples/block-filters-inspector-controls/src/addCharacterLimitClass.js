@@ -28,12 +28,12 @@ const addCharacterLimitClass = createHigherOrderComponent(
 			return <BlockListBlock { ...props } />;
 		};
 	},
-	'addCharacterLimitClass'
+	'addCharacterLimitClass',
 );
 
 // Hook into the BlockListBlock component.
 addFilter(
 	'editor.BlockListBlock',
 	'my-plugin/add-character-limit-class',
-	addCharacterLimitClass
+	addCharacterLimitClass,
 );

@@ -14,13 +14,13 @@ const { state } = store( 'myFruitPlugin', {
 	state: {
 		get numberOfFruitsLeft() {
 			return extraFruit.filter(
-				( fruit ) => ! state.fruits.includes( fruit )
+				( fruit ) => ! state.fruits.includes( fruit ),
 			).length;
 		},
 		get numberOfFoodsLeft() {
 			const context = getContext();
 			return extraFruitFood.filter(
-				( food ) => ! context.foods.includes( food )
+				( food ) => ! context.foods.includes( food ),
 			).length;
 		},
 		get numberOfFruits() {
@@ -32,14 +32,14 @@ const { state } = store( 'myFruitPlugin', {
 		},
 		get randomGlobalFruit() {
 			const extraFruitNotInState = extraFruit.filter(
-				( fruit ) => ! state.fruits.includes( fruit )
+				( fruit ) => ! state.fruits.includes( fruit ),
 			);
 			return getRandomElement( extraFruitNotInState );
 		},
 		get randomLocalFood() {
 			const context = getContext();
 			const extraFoodNotInState = extraFruitFood.filter(
-				( food ) => ! context.foods.includes( food )
+				( food ) => ! context.foods.includes( food ),
 			);
 			return getRandomElement( extraFoodNotInState );
 		},

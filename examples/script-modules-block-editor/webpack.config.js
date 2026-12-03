@@ -12,12 +12,12 @@ module.exports = {
 		ReadingTimePanel: path.resolve(
 			process.cwd(),
 			'src',
-			'ReadingTimePanel.js'
+			'ReadingTimePanel.js',
 		),
 		CopyBlockAsJsonMenuItem: path.resolve(
 			process.cwd(),
 			'src',
-			'CopyBlockAsJsonMenuItem.js'
+			'CopyBlockAsJsonMenuItem.js',
 		),
 		tools: path.resolve( process.cwd(), 'src', 'tools.js' ),
 	},

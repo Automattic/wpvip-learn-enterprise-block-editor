@@ -35,5 +35,5 @@ function customEmbedVariations( settings, name ) {
 wp.hooks.addFilter(
 	'blocks.registerBlockType',
 	'my-plugin/custom-embed-variations',
-	customEmbedVariations
+	customEmbedVariations,
 );

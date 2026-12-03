@@ -6,7 +6,7 @@ export default function Edit() {
 		<p { ...useBlockProps() }>
 			{ __(
 				'Dynamic Modules – hello from the editor!',
-				'script-modules-block-manual'
+				'script-modules-block-manual',
 			) }
 		</p>
 	);

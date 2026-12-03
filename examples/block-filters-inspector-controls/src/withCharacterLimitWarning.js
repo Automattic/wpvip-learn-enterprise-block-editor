@@ -62,5 +62,5 @@ const withCharacterLimitWarning = createHigherOrderComponent( ( BlockEdit ) => {
 addFilter(
 	'editor.BlockEdit',
 	'my-plugin/with-character-limit-warning',
-	withCharacterLimitWarning
+	withCharacterLimitWarning,
 );

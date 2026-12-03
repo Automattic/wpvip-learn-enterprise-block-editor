@@ -7,7 +7,7 @@ export const getReviewStatus = ( postId ) => {
 			path: `/review-system/v1/review/${ postId }`,
 		} );
 		return dispatch(
-			setReviewStatus( postId, response.status, response.log )
+			setReviewStatus( postId, response.status, response.log ),
 		);
 	};
 };

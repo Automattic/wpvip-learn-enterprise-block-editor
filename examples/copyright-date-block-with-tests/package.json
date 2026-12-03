@@ -32,7 +32,7 @@
 		"@testing-library/user-event": "^14.6.1",
 		"@wordpress/blocks": "^14.10.0",
 		"@wordpress/env": "^10.21.0",
-		"@wordpress/scripts": "^30.14.0"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"overrides": {
 		"basic-ftp": "5.3.1",

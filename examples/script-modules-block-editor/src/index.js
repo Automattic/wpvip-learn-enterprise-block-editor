@@ -15,7 +15,7 @@
  * - @wpviplearn/tools (for logging utilities)
  */
 
-/* eslint-disable no-console, import/no-unresolved */
+/* eslint-disable no-console */
 import '@wpviplearn/reading-time-panel';
 const { subscribe } = wp.data;
 
@@ -46,7 +46,7 @@ wp.domReady( async () => {
 
 		if ( previousState !== currentState ) {
 			log(
-				`core/interface state changed from: ${ previousState } to: ${ currentState }`
+				`core/interface state changed from: ${ previousState } to: ${ currentState }`,
 			);
 			previousState = currentState;
 		}
@@ -63,7 +63,7 @@ wp.domReady( async () => {
 				( { registerReadingTimePanel } ) => {
 					log( "'@wpviplearn/reading-time-panel' loaded" );
 					registerReadingTimePanel();
-				}
+				},
 			);
 			hasTriggered = true;
 			unsubscribe();
@@ -82,7 +82,7 @@ setTimeout( () => {
 		( { registerCopyBlockAsJsonMenuItem } ) => {
 			console.log( "'@wpviplearn/copy-block-json' loaded" );
 			registerCopyBlockAsJsonMenuItem();
-		}
+		},
 	);
 }, 3000 );
 

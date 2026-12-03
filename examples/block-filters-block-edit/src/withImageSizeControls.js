@@ -63,5 +63,5 @@ const withImageSizeControls = createHigherOrderComponent( ( BlockEdit ) => {
 addFilter(
 	'editor.BlockEdit',
 	'my-plugin/with-image-size-controls',
-	withImageSizeControls
+	withImageSizeControls,
 );

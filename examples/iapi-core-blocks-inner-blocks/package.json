@@ -19,7 +19,7 @@
 		"@wordpress/interactivity": "^6.19.0"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^27.8.0"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"overrides": {
 		"basic-ftp": "5.3.1",

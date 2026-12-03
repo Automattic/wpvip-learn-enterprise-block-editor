@@ -22,7 +22,7 @@ module.exports = [
 			...defaultConfigModule.plugins.filter(
 				( plugin ) =>
 					plugin.constructor.name !==
-					'DependencyExtractionWebpackPlugin'
+					'DependencyExtractionWebpackPlugin',
 			),
 			new DependencyExtractionWebpackPlugin( {
 				// With modules, use `requestToExternalModule`:

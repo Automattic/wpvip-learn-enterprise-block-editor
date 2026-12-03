@@ -1,1 +1,7 @@
-<?php return array('dependencies' => array('wp-blocks', 'wp-hooks'), 'version' => 'd07b467849b6bd15fa16');
+<?php return array(
+	'dependencies' => array(
+		'wp-blocks',
+		'wp-hooks'
+	),
+	'version' => '9a8a691882e03b1b2e90'
+);

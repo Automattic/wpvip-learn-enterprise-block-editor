@@ -19,7 +19,7 @@ const createVariation = (
 	variationName,
 	title,
 	customAttributes = {},
-	customInnerBlocks = []
+	customInnerBlocks = [],
 ) => {
 	wp.blocks.registerBlockVariation( blockName, {
 		name: variationName,
@@ -60,5 +60,5 @@ createVariation(
 			{},
 			[ [ 'core/paragraph', { content: 'Service 3' } ] ],
 		],
-	]
+	],
 );

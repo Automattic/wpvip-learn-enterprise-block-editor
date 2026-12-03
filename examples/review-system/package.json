@@ -20,16 +20,15 @@
 	"author": "",
 	"license": "GPL-2.0-or-later",
 	"devDependencies": {
-		"@wordpress/scripts": "^26.19.0"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"dependencies": {
-		"@wordpress/api-fetch": "^6.47.0",
-		"@wordpress/components": "^25.13.0",
-		"@wordpress/compose": "^6.26.0",
-		"@wordpress/data": "^8.12.0",
-		"@wordpress/edit-post": "^7.11.0",
-		"@wordpress/element": "^5.24.0",
-		"@wordpress/i18n": "^4.47.0",
-		"@wordpress/plugins": "^5.5.0"
+		"@wordpress/api-fetch": "^8.3.0",
+		"@wordpress/components": "^45.1.0",
+		"@wordpress/data": "^11.3.0",
+		"@wordpress/editor": "^16.3.0",
+		"@wordpress/element": "^10.3.0",
+		"@wordpress/i18n": "^7.3.0",
+		"@wordpress/plugins": "^8.3.0"
 	}
 }

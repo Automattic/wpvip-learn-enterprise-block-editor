@@ -44,7 +44,7 @@ async function setupPostWithCopyrightBlock( { admin, editor, page } ) {
  */
 async function setupPostWithStartingYearCopyrightBlock(
 	{ admin, editor, page },
-	startingYear = '2020'
+	startingYear = '2020',
 ) {
 	await setupPostWithCopyrightBlock( { admin, editor, page } );
 
@@ -53,7 +53,7 @@ async function setupPostWithStartingYearCopyrightBlock(
 
 	// Find the copyright block within the iframe
 	const copyrightBlock = editorIframe.locator(
-		'[data-type="create-block/copyright-date-block-with-tests"]'
+		'[data-type="create-block/copyright-date-block-with-tests"]',
 	);
 
 	// Wait for block to be available
@@ -70,7 +70,7 @@ async function setupPostWithStartingYearCopyrightBlock(
 
 	// Look for the toggle in the sidebar using the specific component selector
 	const showStartingYearToggle = page.locator(
-		'.components-toggle-control label:has-text("Show starting year")'
+		'.components-toggle-control label:has-text("Show starting year")',
 	);
 	await expect( showStartingYearToggle ).toBeVisible();
 
@@ -82,7 +82,7 @@ async function setupPostWithStartingYearCopyrightBlock(
 
 	// Find the starting year input using the specific label selector
 	const startingYearInput = page.locator(
-		'label:has-text("Starting year") + .components-text-control__input'
+		'label:has-text("Starting year") + .components-text-control__input',
 	);
 	await expect( startingYearInput ).toBeVisible();
 

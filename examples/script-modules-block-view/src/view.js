@@ -1,4 +1,4 @@
-/* eslint-disable no-console, import/no-unresolved */
+/* eslint-disable no-console */
 // Import WordPress Interactivity store and moduleOne
 import { store } from '@wordpress/interactivity';
 import { moduleOne } from 'module-1';

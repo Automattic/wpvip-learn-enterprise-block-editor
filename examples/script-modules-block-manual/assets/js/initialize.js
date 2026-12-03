@@ -1,4 +1,4 @@
-/* eslint-disable no-console, import/no-unresolved */
+/* eslint-disable no-console */
 // Import moduleOne from the module-1 package
 import { moduleOne } from 'module-1';
 // Get jQuery from the global window object
@@ -26,7 +26,7 @@ setTimeout( async () => {
 
 // Initialize jQuery functionality when the DOM is fully loaded
 // Using modern jQuery document ready syntax
-$( function () {
+$( function() {
 	console.log( 'jQuery is ready!' );
 	console.log( 'jQuery Version:', $.fn.jquery );
 } );

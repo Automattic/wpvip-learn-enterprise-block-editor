@@ -16,7 +16,7 @@ registerBlockBindingsSource( {
 				readOnlyAttributes.includes( source.args.key )
 			) {
 				values[ attributeName ] = select(
-					'core/editor'
+					'core/editor',
 				).getEditedPostAttribute( source.args.key );
 			}
 		}
