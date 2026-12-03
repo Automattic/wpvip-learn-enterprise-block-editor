@@ -18,11 +18,6 @@
 		"@wordpress/scripts": "^37.3.0"
 	},
 	"dependencies": {
-		"@wordpress/block-editor": "^x.x.x",
-		"@wordpress/data": "^x.x.x",
-		"@wordpress/editor": "^x.x.x",
-		"@wordpress/i18n": "^x.x.x",
-		"@wordpress/plugins": "^x.x.x",
 		"copy-webpack-plugin": "^13.0.0"
 	},
 	"overrides": {
