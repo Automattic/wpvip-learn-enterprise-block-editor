@@ -2,7 +2,7 @@ import { render } from '@testing-library/react';
 import '@testing-library/jest-dom';
 import Save from '../../src/save';
 
-describe.only( 'Save Component', () => {
+describe( 'Save Component', () => {
 	it( 'returns null when fallbackCurrentYear is not provided', () => {
 		const testAttributes = {
 			fallbackCurrentYear: null,

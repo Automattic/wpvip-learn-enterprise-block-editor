@@ -37,7 +37,7 @@ function addAttributes( settings ) {
 addFilter(
 	'blocks.registerBlockType',
 	'quote-random/add-attributes',
-	addAttributes
+	addAttributes,
 );
 
 const quoteApiEditorVariationSettings = {
@@ -87,7 +87,7 @@ const QuoteAPIEditorInspectorControls = ( props ) => {
 		];
 		dispatch( blockEditorStore ).replaceInnerBlocks(
 			clientId,
-			newInnerParagraphWithQuote
+			newInnerParagraphWithQuote,
 		);
 	};
 
@@ -162,5 +162,5 @@ registerBlockVariation( 'core/quote', quoteApiEditorVariationSettings );
 addFilter(
 	'editor.BlockEdit',
 	'quote-random-editor/add-inspector-controls',
-	addInspectorControls
+	addInspectorControls,
 );

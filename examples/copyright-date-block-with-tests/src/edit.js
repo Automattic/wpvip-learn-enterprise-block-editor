@@ -1,4 +1,4 @@
-/* eslint-disable import/no-extraneous-dependencies */
+
 /**
  * Retrieves the translation of text.
  *
@@ -78,14 +78,14 @@ export default function Edit( { attributes, setAttributes } ) {
 				<PanelBody
 					title={ __(
 						'Settings',
-						'copyright-date-block-with-tests'
+						'copyright-date-block-with-tests',
 					) }
 				>
 					<ToggleControl
 						checked={ showStartingYear }
 						label={ __(
 							'Show starting year',
-							'copyright-date-block-with-tests'
+							'copyright-date-block-with-tests',
 						) }
 						onChange={ () =>
 							setAttributes( {
@@ -97,7 +97,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						<TextControl
 							label={ __(
 								'Starting year',
-								'copyright-date-block-with-tests'
+								'copyright-date-block-with-tests',
 							) }
 							value={ startingYear }
 							onChange={ ( value ) =>

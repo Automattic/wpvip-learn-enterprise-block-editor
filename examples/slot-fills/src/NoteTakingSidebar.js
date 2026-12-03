@@ -1,4 +1,3 @@
-/* global localStorage */
 import { __ } from '@wordpress/i18n';
 import { PluginSidebar, store as editorStore } from '@wordpress/editor';
 import { store as coreStore } from '@wordpress/core-data';
@@ -24,7 +23,7 @@ const NoteTakingSidebar = () => {
 	const [ notes, setNotes ] = useState( '' );
 	const postId = useSelect(
 		( select ) => select( 'core/editor' ).getCurrentPostId(),
-		[]
+		[],
 	);
 
 	useEffect( () => {
@@ -63,7 +62,7 @@ const NoteTakingSidebar = () => {
 				<p>
 					{ __(
 						'These notes are saved to local storage individually for each post.',
-						'wpviplearn'
+						'wpviplearn',
 					) }
 				</p>
 				<TextareaControl

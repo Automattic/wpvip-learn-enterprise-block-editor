@@ -1,4 +1,4 @@
-/* eslint-disable import/no-extraneous-dependencies */
+
 // @ts-check
 const path = require( 'path' );
 const { defineConfig } = require( '@playwright/test' );
@@ -15,7 +15,7 @@ module.exports = defineConfig( {
 		baseURL: process.env.WP_BASE_URL || 'http://localhost:8890',
 		storageState: path.join(
 			process.cwd(),
-			'artifacts/storage-state.json'
+			'artifacts/storage-state.json',
 		),
 	},
 } );

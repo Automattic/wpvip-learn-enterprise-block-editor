@@ -23,7 +23,7 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		// The frontend is not in an iframe, so we use the page locator directly
 		// Verify the copyright block is displayed
 		const copyrightBlock = page.locator(
-			'.wp-block-create-block-copyright-date-block-with-tests'
+			'.wp-block-create-block-copyright-date-block-with-tests',
 		);
 		await expect( copyrightBlock ).toBeVisible( { timeout: 30000 } );
 
@@ -45,7 +45,7 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		const startingYear = '2020';
 		await setupPostWithStartingYearCopyrightBlock(
 			{ admin, editor, page },
-			startingYear
+			startingYear,
 		);
 
 		await editor.publishPost();
@@ -56,7 +56,7 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		// Frontend is not in an iframe
 		// Verify the copyright block is displayed
 		const copyrightBlock = page.locator(
-			'.wp-block-create-block-copyright-date-block-with-tests'
+			'.wp-block-create-block-copyright-date-block-with-tests',
 		);
 		await expect( copyrightBlock ).toBeVisible( { timeout: 30000 } );
 
@@ -66,7 +66,7 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		// Verify the block shows both starting and current year
 		await expect( copyrightBlock ).toContainText(
 			`© ${ startingYear }–${ currentYear }`,
-			{ timeout: 10000 }
+			{ timeout: 10000 },
 		);
 	} );
 
@@ -80,13 +80,13 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// Get the current block content from within the iframe
 		await page.waitForTimeout( 1000 ); // Short wait to ensure block is rendered
 		const copyrightBlockEditor = editorIframe.locator(
-			'[data-type="create-block/copyright-date-block-with-tests"]'
+			'[data-type="create-block/copyright-date-block-with-tests"]',
 		);
 		await expect( copyrightBlockEditor ).toBeVisible( { timeout: 15000 } );
 		const initialContent = await copyrightBlockEditor.textContent();
@@ -99,7 +99,7 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		// Frontend is not in an iframe
 		// Verify the copyright block is displayed on frontend
 		const copyrightBlock = page.locator(
-			'.wp-block-create-block-copyright-date-block-with-tests'
+			'.wp-block-create-block-copyright-date-block-with-tests',
 		);
 		await expect( copyrightBlock ).toBeVisible( { timeout: 30000 } );
 
@@ -126,12 +126,12 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 
 		// Get the editor iframe
 		const editorIframe = page.frameLocator(
-			'iframe[name="editor-canvas"]'
+			'iframe[name="editor-canvas"]',
 		);
 
 		// Select the block with retry logic - block is inside iframe
 		const copyrightBlock = editorIframe.locator(
-			'[data-type="create-block/copyright-date-block-with-tests"]'
+			'[data-type="create-block/copyright-date-block-with-tests"]',
 		);
 		await expect( copyrightBlock ).toBeVisible( { timeout: 15000 } );
 		await editor.selectBlocks( copyrightBlock );
@@ -155,19 +155,19 @@ test.describe( 'Copyright Date Block Frontend Test Suite', () => {
 		// Frontend is not in an iframe
 		// Verify the block is displayed with the correct color
 		const frontendCopyrightBlock = page.locator(
-			'.wp-block-create-block-copyright-date-block-with-tests'
+			'.wp-block-create-block-copyright-date-block-with-tests',
 		);
 		await expect( frontendCopyrightBlock ).toBeVisible();
 
 		// Check the block has blue color class
 		await expect( frontendCopyrightBlock ).toHaveClass(
-			/has-accent-3-color/
+			/has-accent-3-color/,
 		);
 
 		// Check the block has the large font size class
 		await expect( frontendCopyrightBlock ).toHaveClass(
 			/has-large-font-size/,
-			{ timeout: 10000 }
+			{ timeout: 10000 },
 		);
 	} );
 } );

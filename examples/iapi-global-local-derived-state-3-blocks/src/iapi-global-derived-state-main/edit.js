@@ -28,7 +28,7 @@ export default function Edit() {
 		<p { ...blockProps }>
 			{ __(
 				'Iapi Global Derived State Main (1)',
-				'iapi-global-derived-state-main'
+				'iapi-global-derived-state-main',
 			) }
 		</p>
 	);

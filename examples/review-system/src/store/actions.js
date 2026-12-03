@@ -27,7 +27,7 @@ export const updateReviewStatus = ( postId, status ) => {
 		} );
 
 		return dispatch(
-			setReviewStatus( postId, response.status, response.log )
+			setReviewStatus( postId, response.status, response.log ),
 		);
 	};
 };
@@ -40,7 +40,7 @@ export const clearHistory = ( postId ) => {
 		} );
 
 		return dispatch(
-			setReviewStatus( postId, response.status, response.log )
+			setReviewStatus( postId, response.status, response.log ),
 		);
 	};
 };

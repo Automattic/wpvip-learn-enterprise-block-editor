@@ -1,4 +1,3 @@
-/* global navigator */
 /* eslint-disable no-console */
 
 import { registerPlugin } from '@wordpress/plugins';

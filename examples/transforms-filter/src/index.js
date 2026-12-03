@@ -12,7 +12,7 @@ function modifyBlockTransforms( settings, name ) {
 						! (
 							transform.type === 'block' &&
 							transform.blocks?.includes( 'core/paragraph' )
-						)
+						),
 				) || [],
 		};
 	}
@@ -42,5 +42,5 @@ function modifyBlockTransforms( settings, name ) {
 addFilter(
 	'blocks.registerBlockType',
 	'my-plugin/modify-paragraph-transforms',
-	modifyBlockTransforms
+	modifyBlockTransforms,
 );

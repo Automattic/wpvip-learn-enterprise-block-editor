@@ -16,7 +16,7 @@ const ReadingTimePanel = () => {
 
 	const postContent = useSelect(
 		( select ) => select( 'core/editor' ).getEditedPostContent(),
-		[]
+		[],
 	);
 
 	// If the post type is not viewable, then do not render my the fill.

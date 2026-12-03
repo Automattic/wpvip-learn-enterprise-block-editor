@@ -22,11 +22,11 @@ function unregisterSocialLinkVariations() {
 		.select( 'core/blocks' )
 		.getBlockVariations( 'core/social-link' );
 
-	allVariations.forEach( function ( variation ) {
+	allVariations.forEach( function( variation ) {
 		if ( allowedVariations.indexOf( variation.name ) === -1 ) {
 			wp.blocks.unregisterBlockVariation(
 				'core/social-link',
-				variation.name
+				variation.name,
 			);
 		}
 	} );

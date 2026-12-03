@@ -6,7 +6,7 @@ export default function Edit() {
 		<p { ...useBlockProps() }>
 			{ __(
 				'Script Modules View – hello from the editor!',
-				'script-modules-view'
+				'script-modules-view',
 			) }
 		</p>
 	);

@@ -34,7 +34,7 @@ afterAll( () => {
 describe( 'Edit Component', () => {
 	it( 'matches snapshot', () => {
 		const { container: renderedEditComponent } = render(
-			<Edit { ...mockEditProps } />
+			<Edit { ...mockEditProps } />,
 		);
 		expect( renderedEditComponent ).toMatchSnapshot();
 	} );
@@ -51,7 +51,7 @@ describe( 'Edit Component', () => {
 			// Find by data attribute instead of text
 			expect( screen.getByTestId( 'panel-body' ) ).toHaveAttribute(
 				'data-title',
-				'Settings'
+				'Settings',
 			);
 		} );
 
@@ -78,7 +78,7 @@ describe( 'Edit Component', () => {
 
 			render( <Edit { ...propsWithStartingYear } /> );
 			expect(
-				screen.getByLabelText( 'Starting year' )
+				screen.getByLabelText( 'Starting year' ),
 			).toBeInTheDocument();
 		} );
 

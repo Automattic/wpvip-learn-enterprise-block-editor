@@ -30,5 +30,5 @@ const addMaxCharactersAttribute = ( settings, name ) => {
 addFilter(
 	'blocks.registerBlockType',
 	'my-plugin/add-max-characters-attribute',
-	addMaxCharactersAttribute
+	addMaxCharactersAttribute,
 );

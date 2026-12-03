@@ -16,7 +16,7 @@ describe( 'Block Registration', () => {
 	beforeEach( () => {
 		registerBlockType(
 			'create-block/copyright-date-block-with-tests',
-			blockJson
+			blockJson,
 		);
 	} );
 
@@ -26,10 +26,10 @@ describe( 'Block Registration', () => {
 
 	it( 'should create a block with default attributes', () => {
 		const block = createBlock(
-			'create-block/copyright-date-block-with-tests'
+			'create-block/copyright-date-block-with-tests',
 		);
 		expect( block.name ).toBe(
-			'create-block/copyright-date-block-with-tests'
+			'create-block/copyright-date-block-with-tests',
 		);
 		expect( block.attributes.fallbackCurrentYear ).toBeUndefined();
 		expect( block.attributes.showStartingYear ).toBeUndefined();
@@ -44,7 +44,7 @@ describe( 'Block Registration', () => {
 		};
 		const block = createBlock(
 			'create-block/copyright-date-block-with-tests',
-			attributes
+			attributes,
 		);
 		expect( block.attributes.fallbackCurrentYear ).toBe( '2024' );
 		expect( block.attributes.showStartingYear ).toBe( true );
