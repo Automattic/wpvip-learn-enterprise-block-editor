@@ -20,6 +20,6 @@
 	"author": "",
 	"license": "GPL-2.0-or-later",
 	"devDependencies": {
-		"@wordpress/scripts": "^37.3.0"
+		"@wordpress/scripts": "latest"
 	}
 }

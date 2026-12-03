@@ -16,7 +16,7 @@
 		"*"
 	],
 	"devDependencies": {
-		"@wordpress/scripts": "^37.3.0"
+		"@wordpress/scripts": "latest"
 	},
 	"overrides": {
 		"basic-ftp": "5.3.1",
