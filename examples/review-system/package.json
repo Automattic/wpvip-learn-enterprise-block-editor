@@ -21,14 +21,5 @@
 	"license": "GPL-2.0-or-later",
 	"devDependencies": {
 		"@wordpress/scripts": "^37.3.0"
-	},
-	"dependencies": {
-		"@wordpress/api-fetch": "^8.3.0",
-		"@wordpress/components": "^45.1.0",
-		"@wordpress/data": "^11.3.0",
-		"@wordpress/editor": "^16.3.0",
-		"@wordpress/element": "^10.3.0",
-		"@wordpress/i18n": "^7.3.0",
-		"@wordpress/plugins": "^8.3.0"
 	}
 }

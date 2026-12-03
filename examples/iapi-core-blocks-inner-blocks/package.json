@@ -15,9 +15,6 @@
 	"files": [
 		"*"
 	],
-	"dependencies": {
-		"@wordpress/interactivity": "^6.19.0"
-	},
 	"devDependencies": {
 		"@wordpress/scripts": "^37.3.0"
 	},

@@ -5,8 +5,7 @@
 		"build": "wp-scripts build"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^37.3.0",
-		"path": "^0.12.7"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"overrides": {
 		"basic-ftp": "5.3.1",
